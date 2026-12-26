@@ -115,6 +115,6 @@ The questions below matter for a paid offering, where we would be the party.
 ## The compliant alternative
 
 If the subscription route is ever unsuitable, the same workflow runs with API-key backends:
-Settings → AI → Anthropic (Claude API) or OpenRouter. Today those backends answer questions and
-analyse targets; building with them needs a file-writing tool loop in our own agent (see
-docs/STATUS.md, "Next").
+Settings → AI → Anthropic (Claude API) or OpenRouter. Those backends answer questions, analyse
+targets and build with our own agent loop and the Build tools. No live API build has been run yet
+(see docs/STATUS.md).
